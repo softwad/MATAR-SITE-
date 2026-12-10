@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matarcorp.com/sitemap.xml

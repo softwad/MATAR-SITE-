@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Matar Corporation</title>
+  <meta name="description" content="Contactez Matar Corporation à Casablanca : 19 rue Ibnou Adil, Bourgogne — matar@matarcorp.com — 06 66 84 51 22.">
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Logo Matar Corporation">
+        <span>MATAR <em>CORPORATION</em></span>
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="#contact-form" class="btn btn-primary">Demander un devis</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Accueil</a> / Contact</div>
+      <h1>Contactez-nous</h1>
+      <p>Une question, un projet, un besoin de conseil&nbsp;? Notre équipe vous répond rapidement.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+
+      <div class="contact-info reveal">
+        <div class="item">
+          <div class="icon">📍</div>
+          <div>
+            <h3>Adresse</h3>
+            <p>19 rue Ibnou Adil, étage 2<br>Bourgogne, Casablanca — Maroc</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">✉️</div>
+          <div>
+            <h3>E-mail</h3>
+            <p><a href="mailto:matar@matarcorp.com">matar@matarcorp.com</a></p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">📞</div>
+          <div>
+            <h3>Téléphone</h3>
+            <p><a href="tel:+212666845122">06 66 84 51 22</a></p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">🕒</div>
+          <div>
+            <h3>Horaires</h3>
+            <p>Lundi – Vendredi : 9h00 – 18h00<br>(GMT+1, heure de Casablanca)</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="form reveal" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nom complet *</label>
+            <input type="text" id="name" name="name" required placeholder="Votre nom">
+          </div>
+          <div class="form-group">
+            <label for="company">Société</label>
+            <input type="text" id="company" name="company" placeholder="Nom de votre organisation">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required placeholder="vous@exemple.com">
+          </div>
+          <div class="form-group">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+212 ...">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Objet de la demande *</label>
+          <select id="subject" name="subject" required>
+            <option value="">— Sélectionnez —</option>
+            <option>Demande de devis</option>
+            <option>Développement de solution</option>
+            <option>Transformation / migration SI</option>
+            <option>Sécurité des infrastructures</option>
+            <option>Conseil &amp; accompagnement</option>
+            <option>Autre demande</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Votre message *</label>
+          <textarea id="message" name="message" required placeholder="Décrivez votre besoin en quelques lignes..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Envoyer le message</button>
+        <p class="form-note" id="form-feedback">* Champs obligatoires. Votre message sera préparé dans votre logiciel de messagerie et envoyé à matar@matarcorp.com.</p>
+      </form>
+
+    </div>
+
+    <div class="container">
+      <div class="map-embed reveal">
+        <iframe
+          title="Localisation de Matar Corporation — Bourgogne, Casablanca"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-7.6500%2C33.5800%2C-7.6000%2C33.6050&layer=mapnik&marker=33.5925%2C-7.6250"
+          loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/img/logo.png" alt="Logo Matar Corporation">
+            <span>MATAR CORPORATION</span>
+          </div>
+          <p>Solutions business et transformation des systèmes d'information, au Maroc et en Afrique.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>19 rue Ibnou Adil, étage 2<br>Bourgogne, Casablanca — Maroc</li>
+            <li><a href="mailto:matar@matarcorp.com">matar@matarcorp.com</a></li>
+            <li><a href="tel:+212666845122">06 66 84 51 22</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="js-year">2026</span> Matar Corporation. Tous droits réservés.</span>
+        <span>Shaping tomorrow with YOU.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

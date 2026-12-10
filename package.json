@@ -1,0 +1,9 @@
+{
+  "name": "matarcorp-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine statique de Matar Corporation",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}
